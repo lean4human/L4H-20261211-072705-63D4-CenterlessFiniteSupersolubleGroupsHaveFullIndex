@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-072705-63D4-CenterlessFiniteSupersolubleGroupsHaveFullIndex",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For a finite group $G$, write $x^G$ for the conjugacy class of an element $x\\in G$ and set $\\operatorname{lc}(G)=\\operatorname{lcm}\\{|x^G|:x\\in G\\}$. The group $G$ has full index if $\\operatorname{lc}(G)=|G|$.\n\nDoes every finite supersoluble group with trivial centre have full index?",
+          "title": "Full index for centre-free finite supersoluble groups",
+          "value": "The question tests whether supersolubility and trivial centre suffice to ensure that the least common multiple of conjugacy class sizes equals the group order."
+        },
+        "zh": {
+          "statement": "设 $G$ 为有限群，记 $x^G$ 为元素 $x\\in G$ 的共轭类，并令 $\\operatorname{lc}(G)=\\operatorname{lcm}\\{|x^G|:x\\in G\\}$。若 $\\operatorname{lc}(G)=|G|$，则称 $G$ 具有满指标。\n\n每个中心平凡的有限超可解群是否都具有满指标？",
+          "title": "中心平凡的有限超可解群是否都具有满指标",
+          "value": "该问题考察超可解性和中心平凡这两个条件是否足以保证共轭类大小的最小公倍数等于群阶。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Alan R. Camina",
+          "Rachel D. Camina"
+        ],
+        "locator": "Question Four dot Two of A note on some properties of the least common multiple of conjugacy class sizes (2012), as reproduced in Groups of full index revisited, Section One, page two, Question b.",
+        "path": "README.md",
+        "prior_credit": "Alan Camina and Rachel Camina posed the question in their 2012 publication. Alan R. Camina, Rachel D. Camina, Mark L. Lewis, Iris Gilabert and Jack Saunders explicitly answered it in the negative in Groups of full index revisited (2026), including centre-free split metacyclic counterexamples in Section Three, Examples Three dot One and Three dot Two.",
+        "revision": "51a2c09f204b0e9a753631575e661543f81de419",
+        "sha256": "b90eb55a6759d9e37ef7605883c96da08e3a75b138d0f6f6fb0f3de19d66922e"
+      },
+      "state": "preparing",
+      "target_digest": "e4b9ff8d31846615f3724c47c28a9d74d60acb6168160a8e31e4ba3623d020e1"
+    }
+  }
 }
