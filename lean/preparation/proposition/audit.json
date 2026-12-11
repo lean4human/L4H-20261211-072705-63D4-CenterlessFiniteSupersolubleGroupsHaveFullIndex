@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The trivial group and finite groups of both parities remain in the quantified domain. Each group is tested only when the two stated premises hold.",
+      "clause": "universal-question",
+      "conclusion": "The implication states the affirmative direction of the question. A group satisfying its premises with unequal cardinalities disproves the entire proposition.",
+      "definitions": "The two antecedents are supersolubility and trivial centre. The consequent is the equality in the paper’s definition of full index.",
+      "dependencies": "The statement uses a finite enumeration and Mathlib group operations and cardinalities. It contains no hypothesis taken from the later counterexamples.",
+      "hypotheses": "A normal series with prime order successive quotients and trivial centre are separate premises for the same finite group.",
+      "nonvacuity": "The hypotheses hold for the trivial group and for the symmetric group on three letters. The published split metacyclic examples also satisfy them.",
+      "quantifiers": "The outer quantifier ranges over every group with a finite enumeration. Finiteness permits transport to a finite standard carrier if required by the fixed Lean universe.",
+      "scope_and_credit": "The source is Alan R. Camina and Rachel D. Camina’s 2012 Question Four dot Two, quoted as Question b on page two by the original authors and their three coauthors in 2026.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "When the length is zero, the endpoints coincide and force the ambient group to be trivial. For a positive length the prime sizes force strict steps. Values after the chosen length have no effect.",
+      "clause": "supersolubility",
+      "conclusion": "The subgroup-family condition supplies exactly the supersolubility premise. A prime order factor is cyclic, so the standard prime cyclic factor formulation has the same meaning.",
+      "definitions": "For nested finite subgroups, the larger order divided by the smaller order is the order of the successive quotient. Multiplication by a prime encodes the required prime index.",
+      "dependencies": "This correspondence uses finite subgroup and index arithmetic. Normality of each subgroup in the ambient group gives the normality needed inside the next subgroup.",
+      "hypotheses": "The initial term is the identity subgroup, the final term is the whole group, and each subgroup in the finite list is normal in the ambient group. Inclusions are checked at every step.",
+      "nonvacuity": "The trivial group has a zero length series. The prime cyclic subgroup of order three in the symmetric group on three letters gives a nontrivial series example.",
+      "quantifiers": "One takes an existential length and subgroup family for each ambient group. All terms through that length are normal, and a prime is chosen separately for each consecutive pair.",
+      "scope_and_credit": "Supersolubility is a standard hypothesis of the 2012 question. The frozen manuscript explicitly unfolds it and the 2026 text uses the same term for the metacyclic examples.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The centre of the trivial group is the bottom subgroup. For a nontrivial abelian group the centre is the entire group, which rules out that boundary family.",
+      "clause": "trivial-centre",
+      "conclusion": "The centre equality imposes an antecedent on the group and leaves the full-index equality as the consequent of the question.",
+      "definitions": "The bottom subgroup is the singleton identity subgroup, so equality of the centre with it expresses precisely the manuscript’s definition of trivial centre.",
+      "dependencies": "Mathlib supplies the centre and the bottom element of the subgroup lattice. Their equality needs no separately chosen notion of conjugacy.",
+      "hypotheses": "Trivial centre is required in conjunction with supersolubility. The Lean declaration places it as a premise before the equality of cardinalities.",
+      "nonvacuity": "The symmetric group on three letters has trivial centre and is supersoluble. The split metacyclic witnesses in the later paper are also centre-free.",
+      "quantifiers": "The centre is taken for the same arbitrary finite group as in the universal statement. Equality of subgroups addresses every central element.",
+      "scope_and_credit": "Trivial centre is explicit in the 2012 question as quoted on page two in 2026. The counterexamples’ trivial centre is stated on page six.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A group has an identity element. Its conjugacy class has size one, so the collection is nonempty and the definition also applies to the trivial group.",
+      "clause": "class-size-lcm",
+      "conclusion": "The finite least common multiple expression is the left side of the equality defining full index in the conclusion.",
+      "definitions": "The manuscript’s class notation denotes the same conjugates as the Lean conjugacy class set. Repeated class representatives repeat cardinalities without changing the least common multiple.",
+      "dependencies": "The form uses Mathlib’s conjugacy class set and its natural cardinality with the least common multiple over the finite carrier.",
+      "hypotheses": "Finiteness ensures that each class cardinality is finite and the least common multiple is over a finite collection. Supersolubility and centre do not change its definition.",
+      "nonvacuity": "The conjugacy classes of the symmetric group on three letters have sizes one, two, and three, with least common multiple six.",
+      "quantifiers": "The finite enumeration ranges over every element in the given group. Each element contributes the cardinality of its own conjugacy class.",
+      "scope_and_credit": "The first item of the definition on page one of the 2026 paper gives this least common multiple over all group elements. The frozen wording matches that item.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For the trivial group both sides equal one. For larger groups the equality still checks the full order without replacing it with a prime-divisibility or existence condition.",
+      "clause": "full-index-equality",
+      "conclusion": "Equality of the least common multiple and the group order is precisely full index. The later split metacyclic counterexamples each have group order six thousand three hundred twenty-one and least common multiple nine hundred three, so the equality fails.",
+      "definitions": "In the target the order of the ambient finite group is its natural cardinality. The left side is the least common multiple of conjugacy class cardinalities.",
+      "dependencies": "This comparison uses the finite enumeration, conjugacy class cardinality, and group cardinality from Mathlib. No later result is used as an assumption.",
+      "hypotheses": "The sole group-specific conditions are a prime factor normal series and trivial centre. No odd order restriction or condition on quasi-central primes is present.",
+      "nonvacuity": "Both outcomes occur among groups satisfying the hypotheses. The symmetric group on three letters has full index, and the later paper supplies split metacyclic groups that fail it.",
+      "quantifiers": "The equality is required for every finite group satisfying both premises. The least common multiple still ranges over all elements of that group.",
+      "scope_and_credit": "The equality is the criterion in Definition item one on page one. The negative answer is credited to the five authors of the 2026 paper, with explicit examples on page six.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "45a10c9174a6cdf63b0d628db65f9cdceea59cf8cbcec9c395f0c14da6ab5645",
+  "repository": "lean4human/L4H-20261211-072705-63D4-CenterlessFiniteSupersolubleGroupsHaveFullIndex",
+  "reviewer_operation": "site-review-fcB6Rtk8tgfcKNgRFRoTimxFm4LFoKK-y2TmIMZdyYY",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The original question is explicitly attributed to the 2012 proceedings paper and reproduced by its two authors, together with their three coauthors, in the 2026 paper. Question b on page two and Definition item one on page one account for the complete target: every finite supersoluble group with trivial centre is asked to have full index. The five clauses account for the full universal statement, the normal prime factor series, the centre, the class-size least common multiple, and the group order equality. Page six supplies a negative answer by examples satisfying both premises. The frozen proposition keeps the affirmative direction. The original printed pages of the 2012 proceedings article are absent from the frozen evidence, so the question text and location are verified through the original authors’ explicit republication and bibliography.",
+  "source_digest": "b90eb55a6759d9e37ef7605883c96da08e3a75b138d0f6f6fb0f3de19d66922e",
+  "target_id": "proposition"
+}
