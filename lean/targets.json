@@ -24,6 +24,30 @@
           "value": "该问题考察超可解性和中心平凡这两个条件是否足以保证共轭类大小的最小公倍数等于群阶。"
         }
       },
+      "review": {
+        "boundary_cases": "A series of length zero is admitted for the trivial group, whose only conjugacy class has size one. Positive length forces strict inclusion at each step through the prime index. No parity, size threshold, or nontriviality restriction is present.",
+        "correspondence": {
+          "conclusion": "The least common multiple of the sizes of all conjugacy classes equals the order of the group. This is the affirmative proposition tested by the original question.",
+          "correspondence": "A finite group supplies a finite enumeration. A subgroup family supplies the series. The Lean centre is compared with the bottom subgroup and the final equality compares the least common multiple over individual class cardinalities with the group cardinality.",
+          "definitions": "Definition item one on page one identifies full index with equality of the conjugacy class size least common multiple and the order of the group. The frozen text unfolds supersolubility by a series normal in the ambient group with prime order factors.",
+          "hypotheses": "The group is finite, admits a series of normal subgroups with prime order successive factors, and has centre consisting only of the identity. There is no odd order or almost simple premise.",
+          "reviewer": "site-review-fcB6Rtk8tgfcKNgRFRoTimxFm4LFoKK-y2TmIMZdyYY",
+          "scope": "The original question is attributed to Alan R. Camina and Rachel D. Camina in 2012. Their own restatement in the 2026 paper gives the exact question and the later paper gives a complete negative answer. Questions a and c on the same page and Conjecture One in Section Four are separate.",
+          "source_statement": "The 2026 paper restates the 2012 Question Four dot Two as Question b on page two. The inclusive mathematical domain is finite groups and the question asks whether every supersoluble group with trivial centre has full index."
+        },
+        "dependencies": "The target imports Mathlib for finite group structure, subgroup normality and centre, prime natural numbers, finite cardinalities, conjugacy classes, and finite least common multiples. The statement does not assume a later theorem or a particular candidate counterexample.",
+        "domains": "The quantifier covers arbitrary finite groups up to isomorphism. A finite group on a larger universe may be transported to a finite standard carrier in the universe of the Lean target, preserving all predicates in the proposition.",
+        "evidence": {
+          "audit_sha256": "d9701ae074d9d9794408b4d5d2fa763c5bf4abdc4d6204626b7f8049a20f9df8",
+          "owner_pull_request": 1,
+          "proposal_sha256": "45a10c9174a6cdf63b0d628db65f9cdceea59cf8cbcec9c395f0c14da6ab5645"
+        },
+        "nonvacuity": "The trivial group and the symmetric group on three letters satisfy the hypotheses. The later paper gives explicit nontrivial split metacyclic groups satisfying both hypotheses and failing the conclusion.",
+        "preparer": "site-publication-51a2c09f204b0e9a753631575e661543f81de419",
+        "reviewer": "site-review-fcB6Rtk8tgfcKNgRFRoTimxFm4LFoKK-y2TmIMZdyYY",
+        "source_sha256": "b90eb55a6759d9e37ef7605883c96da08e3a75b138d0f6f6fb0f3de19d66922e",
+        "target_digest": "e4b9ff8d31846615f3724c47c28a9d74d60acb6168160a8e31e4ba3623d020e1"
+      },
       "source": {
         "authors": [
           "Alan R. Camina",
@@ -35,7 +59,7 @@
         "revision": "51a2c09f204b0e9a753631575e661543f81de419",
         "sha256": "b90eb55a6759d9e37ef7605883c96da08e3a75b138d0f6f6fb0f3de19d66922e"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "e4b9ff8d31846615f3724c47c28a9d74d60acb6168160a8e31e4ba3623d020e1"
     }
   }
